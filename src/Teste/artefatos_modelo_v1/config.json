@@ -1,0 +1,9 @@
+{
+  "MAXLEN": 50,
+  "PAD_ID": 0,
+  "mask_zero": true,
+  "truncating": "post",
+  "padding": "post",
+  "embedding_dim": 50,
+  "vocab_size": 31362
+}

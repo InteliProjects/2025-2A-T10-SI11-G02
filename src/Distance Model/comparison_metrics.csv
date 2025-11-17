@@ -1,0 +1,3 @@
+model,accuracy,f1,auc,epochs_trained,best_val_loss
+baseline,0.653,0.555,0.747,30,0.6158487796783447
+multifeature,0.889,0.883,0.963,50,0.25640004873275757

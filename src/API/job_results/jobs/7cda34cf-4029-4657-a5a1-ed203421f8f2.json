@@ -1,0 +1,42 @@
+{
+  "job_id": "7cda34cf-4029-4657-a5a1-ed203421f8f2",
+  "filename": "2025 ARTs de julho a setembro_otimizado.parquet",
+  "email": "erikbatista1222@gmail.com",
+  "status": "completed",
+  "created_at": "2025-10-07T20:13:13.165460",
+  "total_rows": 609236,
+  "progress": 100,
+  "temp_file_path": "C:\\Users\\Inteli\\AppData\\Local\\Temp\\tmpx_0hyudz.parquet",
+  "stages": {
+    "file_validation": {
+      "status": "completed",
+      "progress": 100
+    },
+    "distance_analysis": {
+      "status": "completed",
+      "progress": 100
+    },
+    "text_analysis": {
+      "status": "completed",
+      "progress": 100
+    },
+    "file_generation": {
+      "status": "completed",
+      "progress": 100
+    },
+    "email_notification": {
+      "status": "completed",
+      "progress": 100
+    }
+  },
+  "started_at": "2025-10-07T20:13:14.293605",
+  "result_file": "batch_results_7cda34cf_20251007_210219.csv",
+  "result_summary": {
+    "total_analyzed": 609236,
+    "high_risk": 41119,
+    "medium_risk": 220425,
+    "low_risk": 347692,
+    "has_distance_analysis": true
+  },
+  "completed_at": "2025-10-07T21:02:32.618173"
+}
